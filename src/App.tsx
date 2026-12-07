@@ -6,6 +6,7 @@ import CertificationsPage from "./pages/CertificationsPage";
 import ContactPage from "./pages/ContactPage";
 import BlogsPage from "./pages/BlogsPage";
 import BlogPostPage from "./pages/BlogPostPage";
+import SkillsPage from "./pages/SkillsPage";
 
 export default function App() {
   return (
@@ -13,6 +14,7 @@ export default function App() {
       <Route path="/" element={<HomePage />} />
       <Route path="/testing-demos" element={<TestingProjectPage />} />
       <Route path="/work" element={<WorkExperiencePage  />} />
+      <Route path="/skills" element={<SkillsPage />} />
       <Route path="/certifications" element={<CertificationsPage />} />
       <Route path="/contact" element={<ContactPage />} />
       <Route path="/blogs" element={<BlogsPage />} />

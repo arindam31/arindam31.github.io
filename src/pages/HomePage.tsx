@@ -1,6 +1,6 @@
 import Header from "../components/Header";
 import IntroSection from "../components/IntroSection";
-import SkillSection from "../components/SkillsSection";
+import CoreSkillsSection from "../components/CoreSkillsSection";
 import WorkHistorySection from "../components/WorkHistorySection";
 import ContactSection from "../components/ContactSection";
 import FeaturedWorkSection from "../components/FeaturedWorkSection";
@@ -25,7 +25,7 @@ export default function HomePage() {
         <hr className="my-8 border-gray-200 dark:border-gray-700" />
 
         {/* Skills */}
-        <SkillSection compact />
+        <CoreSkillsSection />
 
         {/* Featured Work */}
         <FeaturedWorkSection />
