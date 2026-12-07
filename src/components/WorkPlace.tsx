@@ -21,7 +21,7 @@ export default function WorkPlace({ work }: { work: WorkItem }) {
             </p>
           )}
 
-          {work.skills?.length && (
+          {work.skills?.length ? (
             <div className="mt-4">
               <h4 className="font-semibold mb-2 text-gray-700 dark:text-gray-100">
                 Tech Stack:
@@ -30,14 +30,14 @@ export default function WorkPlace({ work }: { work: WorkItem }) {
                 {work.skills.map((skill, idx) => (
                   <li
                     key={idx}
-                    className="bg-gray-100 text-gray-800 dark:text-gray-800 dark:text-gray-100 rounded-full px-3 py-1 text-sm"
+                    className="bg-gray-100 text-gray-800 dark:bg-gray-500 dark:text-gray-100 rounded-full px-3 py-1 text-sm"
                   >
                     {skill.title}
                   </li>
                 ))}
               </ul>
             </div>
-          )}
+          ) : null}
         </div>
 
         {/* RIGHT COLUMN - ACHIEVEMENTS */}
