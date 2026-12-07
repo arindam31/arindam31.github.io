@@ -1,5 +1,5 @@
 import { projects } from "../data/projects";
-import Project from "./project";
+import Project from "./Project";
 
 interface ProjectSectionProps {
   showHeader?: boolean;

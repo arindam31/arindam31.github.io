@@ -23,9 +23,37 @@ function requireSkill(title: string): SkillProps {
 
 export const workHistory: WorkItem[] = [
     {
+        title: "HPC Benchmarking / Python Developer",
+        company: "IMS Nanofabrication",
+        description: "Multi-beam mask writers for the semiconductor industry. Focused on continuous improvement of development, testing, and deployment workflows.",
+        period: "April 2026 - December 2026",
+        location: "Vienna, Austria",
+        achievements: [
+            "Standardized the internal CLI tool used for performance benchmarking, built with Python and Click.",
+            "Improved benchmarking graphs for CPU and GPU statistics, making performance results easier to read and compare.",
+            "Maintained and expanded internal Python modules.",
+            "Implemented and executed automated tests using object-oriented Python and pytest to ensure software quality and reliability.",
+            "Developed and maintained database integrations with InfluxDB and similar data stores.",
+            "Performed data analysis tasks, including data cleaning, processing, and statistical evaluation with Pandas and Jupyter Notebook.",
+            "Automated data extraction, analysis, and visualization workflows to make them more reliable."
+        ],
+        skills: [
+            requireSkill("Python"),
+            requireSkill("Click"),
+            requireSkill("Pandas"),
+            requireSkill("Jupyter Notebook"),
+            requireSkill("Plotly"),
+            requireSkill("Pytest"),
+            requireSkill("InfluxDB"),
+            requireSkill("Logging"),
+            requireSkill("Linux"),
+            requireSkill("Git"),
+            requireSkill("Gerrit"),
+        ]
+    },
+    {
         title: "QA Automation Engineer — Deployment & System Validation",
         company: "Oraion",
-        description: "Remote",
         period: "August 2025 - January 2026",
         location: "Remote",
         achievements: [
