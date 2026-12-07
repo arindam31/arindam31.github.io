@@ -10,7 +10,9 @@ export type CategoryName =
   | "Monitoring & Observability"
   | "Languages"
   | "CI/CD"
-  | "AI Tools";
+  | "AI Tools"
+  | "Data Analysis"
+  | "Developer Tools";
 
 export type SkillProps = {
   title: string;
@@ -29,6 +31,8 @@ export const categories: { name: CategoryName; icon?: string }[] = [
   { name: "Languages" },
   { name: "CI/CD" },
   { name: "AI Tools" },
+  { name: "Data Analysis" },
+  { name: "Developer Tools" },
 ];
 
 export const skills: SkillProps[] = [
@@ -36,24 +40,6 @@ export const skills: SkillProps[] = [
     title: "Django",
     description: "Django comes with batteries included for faster deployments.",
     category: "Backend Framework",
-    show: true,
-  },
-  {
-    title: "Flask",
-    description: "Lightweight Python framework.",
-    category: "Backend Framework",
-    show: true,
-  },
-  {
-    title: "FastAPI",
-    description: "Fastest ASGI backend framework with built-in swagger support.",
-    category: "Backend Framework",
-    show: true,
-  },
-  {
-    title: "Dramatiq",
-    description: "Fast and reliable background task processing for Python.",
-    category: "Task Scheduling",
     show: true,
   },
   {
@@ -65,18 +51,6 @@ export const skills: SkillProps[] = [
   {
     title: "Pytest",
     description: "Python's testing framework with powerful fixtures and plugins.",
-    category: "Testing",
-    show: true,
-  },
-  {
-    title: "Playwright",
-    description: "Modern end-to-end testing framework for web applications.",
-    category: "Testing",
-    show: true,
-  },
-  {
-    title: "Locust",
-    description: "Load testing tool for APIs.",
     category: "Testing",
     show: true,
   },
@@ -99,22 +73,10 @@ export const skills: SkillProps[] = [
     show: true,
   },
   {
-    title: "GitHub Actions",
-    description: "CI/CD pipelines integrated with GitHub repositories.",
-    category: "CI/CD",
-    show: true,
-  },
-  {
     title: "Postgres",
     description: "Advanced relational database with extensions like PostGIS.",
     category: "Database",
     show: true,
-  },
-  {
-    title: "MySql",
-    description: "Relational database from Oracle.",
-    category: "Database",
-    show: false,
   },
   {
     title: "Redis",
@@ -125,18 +87,6 @@ export const skills: SkillProps[] = [
   {
     title: "Python",
     description: "Programming/Scripting Language.",
-    category: "Languages",
-    show: true,
-  },
-  {
-    title: "JavaScript",
-    description: "Dynamic scripting language for web development.",
-    category: "Languages",
-    show: true,
-  },
-  {
-    title: "TypeScript",
-    description: "Typed superset of JavaScript for scalable applications.",
     category: "Languages",
     show: true,
   },
@@ -189,9 +139,57 @@ export const skills: SkillProps[] = [
     show: false,
   },
   {
-    title: "Claude AI",
-    description: "AI assistant for coding, analysis, and automation.",
-    category: "AI Tools",
+    title: "InfluxDB",
+    description: "Time-series database for metrics and benchmark data.",
+    category: "Database",
+    show: true,
+  },
+  {
+    title: "Logging",
+    description: "Structured application logging with Python's logging module.",
+    category: "Monitoring & Observability",
+    show: true,
+  },
+  {
+    title: "Pandas",
+    description: "Data cleaning, processing, and statistical analysis in Python.",
+    category: "Data Analysis",
+    show: true,
+  },
+  {
+    title: "Jupyter Notebook",
+    description: "Interactive notebooks for data exploration and analysis.",
+    category: "Data Analysis",
+    show: true,
+  },
+  {
+    title: "Plotly",
+    description: "Interactive charts and graphs for data visualization.",
+    category: "Data Analysis",
+    show: true,
+  },
+  {
+    title: "Click",
+    description: "Python library for building command-line tools.",
+    category: "Developer Tools",
+    show: true,
+  },
+  {
+    title: "Linux",
+    description: "Development, scripting, and deployment on Linux systems.",
+    category: "Developer Tools",
+    show: true,
+  },
+  {
+    title: "Git",
+    description: "Distributed version control.",
+    category: "Developer Tools",
+    show: true,
+  },
+  {
+    title: "Gerrit",
+    description: "Code review system built on Git.",
+    category: "Developer Tools",
     show: true,
   },
 ];

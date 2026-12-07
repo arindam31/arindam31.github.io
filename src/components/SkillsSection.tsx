@@ -20,6 +20,14 @@ const skillGroups: SkillGroup[] = [
     categories: ["Container Technologies", "Cloud Services", "Monitoring & Observability", "CI/CD"],
   },
   {
+    name: "Data Analysis",
+    categories: ["Data Analysis"],
+  },
+  {
+    name: "Developer Tools",
+    categories: ["Developer Tools"],
+  },
+  {
     name: "Frontend",
     categories: ["Frontend Framework"],
   },
