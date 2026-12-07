@@ -3,6 +3,7 @@ import IntroSection from "../components/IntroSection";
 import SkillSection from "../components/SkillsSection";
 import WorkHistorySection from "../components/WorkHistorySection";
 import ContactSection from "../components/ContactSection";
+import FeaturedWorkSection from "../components/FeaturedWorkSection";
 
 const introText =
   "QA Engineer & Python Developer with 15+ years of experience in test automation, backend development, and DevOps. I build reliable software and the tools to test it.";
@@ -24,6 +25,9 @@ export default function HomePage() {
 
         {/* Skills */}
         <SkillSection compact />
+
+        {/* Featured Work */}
+        <FeaturedWorkSection />
 
         {/* Work History */}
         <section className="mb-12">
