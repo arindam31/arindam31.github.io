@@ -21,11 +21,13 @@ export default function Header() {
     <header className="sticky top-0 bg-white/80 dark:bg-gray-900/80 backdrop-blur border-b border-gray-200 dark:border-gray-700 z-50 shadow-sm">
       <nav className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-3 flex items-center justify-between flex-nowrap">
         {/* Logo / Site Title */}
-        <Link
-          to="/"
-          className="text-xl font-bold tracking-tight text-gray-900 dark:text-white hover:text-blue-600 dark:hover:text-blue-400 transition-colors"
-        >
-          Arindam's Portfolio
+        <Link to="/" className="group flex flex-col leading-tight">
+          <span className="text-lg font-bold tracking-tight text-gray-900 dark:text-white group-hover:text-blue-600 dark:group-hover:text-blue-400 transition-colors">
+            Arindam Roychowdhury
+          </span>
+          <span className="text-xs font-medium text-gray-500 dark:text-gray-400">
+            QA Engineer &amp; Python Developer
+          </span>
         </Link>
 
         {/* Full nav on medium+ screens */}

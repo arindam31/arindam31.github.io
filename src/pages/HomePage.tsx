@@ -17,6 +17,7 @@ export default function HomePage() {
         <IntroSection
           headerText="Hey, I'm Arindam"
           bodyText={introText}
+          location="Vienna, Austria"
           showImage={true}
         />
 
