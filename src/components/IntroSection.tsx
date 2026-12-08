@@ -111,7 +111,7 @@ export default function IntroSection({
           {showActions && (
             <div className="mt-5 flex flex-wrap justify-center sm:justify-start gap-3">
               <a
-                href="/Resume_ArindamRoychowdhury_Python_Developer.pdf"
+                href="/Resume_Arindam_Roychowdhury.pdf"
                 target="_blank"
                 rel="noopener noreferrer"
                 className={primaryBtn}

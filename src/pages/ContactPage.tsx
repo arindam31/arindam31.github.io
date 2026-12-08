@@ -76,7 +76,7 @@ export default function ContactPage() {
             <div>
               <p className="text-xs text-gray-500 dark:text-gray-400 uppercase tracking-wide font-semibold mb-0.5">Resume</p>
               <a
-                href="/Resume_ArindamRoychowdhury_Python_Developer.pdf"
+                href="/Resume_Arindam_Roychowdhury.pdf"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="text-gray-900 dark:text-white hover:text-blue-600 dark:hover:text-blue-400 transition"

@@ -28,7 +28,7 @@ export default function ContactSection() {
             GitHub
           </a>
           <a
-            href="/Resume_ArindamRoychowdhury_Python_Developer.pdf"
+            href="/Resume_Arindam_Roychowdhury.pdf"
             target="_blank"
             rel="noopener noreferrer"
             className="px-4 py-2 border border-gray-300 dark:border-gray-600 text-gray-700 dark:text-gray-300 text-sm rounded-lg hover:bg-gray-100 dark:hover:bg-gray-800 transition"
