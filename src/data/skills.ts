@@ -109,13 +109,13 @@ export const skills: SkillProps[] = [
     show: true,
   },
   {
-    title: "SQL Alchemy",
+    title: "SQLAlchemy",
     description: "ORM to query database.",
     category: "Database",
     show: true,
   },
   {
-    title: "Restful APIs",
+    title: "RESTful APIs",
     description: "API design pattern for web services.",
     category: "Web Services",
     show: true,

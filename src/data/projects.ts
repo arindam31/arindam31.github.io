@@ -41,7 +41,7 @@ export const projects: ProjectType[] = [
       requireSkill("Docker"),
       requireSkill("Pytest"),
       requireSkill("React"),
-      requireSkill("SQL Alchemy"),
+      requireSkill("SQLAlchemy"),
     ],
     images: [
       "/screenshots/imt/calender_frontend.png",

@@ -3,7 +3,7 @@ import type { BlogPost } from "../data/blogs";
 
 export default function BlogCard({ post }: { post: BlogPost }) {
   return (
-    <article className="border rounded-2xl p-6 shadow-sm bg-white dark:bg-gray-600 hover:shadow-md transition-shadow flex flex-col">
+    <article className="border border-gray-200 dark:border-gray-700 rounded-2xl p-6 shadow-sm bg-white dark:bg-gray-800 hover:shadow-md transition-shadow flex flex-col">
       {post.coverImage && (
         <img
           src={post.coverImage}

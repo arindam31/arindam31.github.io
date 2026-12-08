@@ -72,21 +72,21 @@ export const workHistory: WorkItem[] = [
     {
         title: "Senior Software Engineer",
         company: "Neke-Neke GmbH",
-        description: "Medical softwares and Software services",
+        description: "Medical software and software services",
         period: "April 2023 - December 2024",
         location: "Salzburg (Full remote)",
         achievements: [
-            "Led a project creating a complete Patient Appointment booking system.",
-            "Designed RESTful APIs, planned Domain logic, and implemented complete API tests with PyTest",
-            "Complete dockerized deployment",
-            "Git Workflow for test and deploy.",
-            "Brought Django as backend tool into the company and showed/trained how to work with it.",
-            "Introducted Sentry for all running projects for continuous performance monitoring"
+            "Led the project to build a complete patient appointment booking system.",
+            "Designed RESTful APIs, planned domain logic, and implemented complete API tests with pytest.",
+            "Set up a fully Dockerized deployment.",
+            "Set up Git workflows for testing and deployment.",
+            "Introduced Django as the company's backend framework and trained the team to use it.",
+            "Introduced Sentry across all running projects for continuous performance monitoring."
         ],
         skills:  [
             requireSkill("Django"),
             requireSkill("Docker"),
-            requireSkill("Restful APIs"),
+            requireSkill("RESTful APIs"),
             requireSkill("AWS"),
             requireSkill("Postgres"),
             requireSkill("Redis"),
@@ -101,16 +101,16 @@ export const workHistory: WorkItem[] = [
         period: "July 2021 - March 2023",
         location: "Vienna",
         achievements: [
-            "Took charge of Testing mobile, customer web app and admin site",
-            "Automated API testing with Python and Pytest",
-            "Took charge of legacy Django based code and improved it bringing order in chaos.",
-            "Created companies first AWS lambda based feature",
-            "Created Dashboards showing metrics from data."
+            "Took charge of testing the mobile app, customer web app, and admin site.",
+            "Automated API testing with Python and pytest.",
+            "Took ownership of a legacy Django codebase and restructured it into a maintainable state.",
+            "Built the company's first AWS Lambda-based feature.",
+            "Created dashboards to visualize metrics from collected data."
         ],
         skills:  [
             requireSkill("Django"),
             requireSkill("Docker"),
-            requireSkill("Restful APIs"),
+            requireSkill("RESTful APIs"),
             requireSkill("Pytest"),
 
         ]
@@ -122,9 +122,9 @@ export const workHistory: WorkItem[] = [
         period: "October 2019 - April 2021",
         location: "Klaus (Vorarlberg)",
         achievements: [
-            "Maintained and expanded Pytest based Test Framework writing integration tests for OEM products. ",
-            "Monitored daily test runs on Build bot (Continuous testing tool) and debugged issues",
-            "Monitored system performance and added performance tests using Grafana , Prometheus, and InfluxDB",
+            "Maintained and expanded a pytest-based test framework, writing integration tests for OEM products.",
+            "Monitored daily test runs on Buildbot (continuous testing) and debugged failures.",
+            "Monitored system performance and added performance tests using Grafana, Prometheus, and InfluxDB.",
         ],
         skills:  [
             requireSkill("Python"),

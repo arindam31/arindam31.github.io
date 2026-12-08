@@ -179,7 +179,8 @@ export default function BlogPostPage() {
   };
 
   return (
-    <div className="min-h-screen bg-gray-50 dark:bg-gray-900">
+    <div className="bg-gray-50 dark:bg-gray-900">
+      <title>{`${meta?.title ?? "Blog"} · Arindam Roychowdhury`}</title>
       <Header />
       <main className="max-w-3xl mx-auto px-4 sm:px-6 py-8">
         <div className="mb-6">
@@ -195,7 +196,7 @@ export default function BlogPostPage() {
         )}
 
         {fetchState.status === "error" && (
-          <div className="border rounded-2xl p-8 bg-white dark:bg-gray-600 shadow-sm text-center">
+          <div className="border border-gray-200 dark:border-gray-700 rounded-2xl p-8 bg-white dark:bg-gray-800 shadow-sm text-center">
             <p className="text-red-600 dark:text-red-400 font-semibold mb-2">Could not load post</p>
             <p className="text-gray-500 dark:text-gray-300 text-sm">{fetchState.message}</p>
           </div>

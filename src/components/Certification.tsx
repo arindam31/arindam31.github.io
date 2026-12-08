@@ -2,7 +2,7 @@ import { CertificationProps } from "../data/certifications";
 
 export default function Certification({ cert }: { cert: CertificationProps }) {
   return (
-    <article className="border rounded-2xl p-6 shadow-sm bg-white dark:bg-gray-600">
+    <article className="border border-gray-200 dark:border-gray-700 rounded-2xl p-6 shadow-sm bg-white dark:bg-gray-800">
       <div className="flex flex-col md:flex-row gap-6">
         <div className="flex-1 space-y-2">
           <h3 className="text-xl font-semibold text-blue-800 dark:text-blue-300">
