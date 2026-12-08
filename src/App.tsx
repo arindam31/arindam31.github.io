@@ -7,6 +7,7 @@ import ContactPage from "./pages/ContactPage";
 import BlogsPage from "./pages/BlogsPage";
 import BlogPostPage from "./pages/BlogPostPage";
 import SkillsPage from "./pages/SkillsPage";
+import NotFoundPage from "./pages/NotFoundPage";
 
 export default function App() {
   return (
@@ -19,6 +20,7 @@ export default function App() {
       <Route path="/contact" element={<ContactPage />} />
       <Route path="/blogs" element={<BlogsPage />} />
       <Route path="/blogs/:slug" element={<BlogPostPage />} />
+      <Route path="*" element={<NotFoundPage />} />
     </Routes>
   );
 }
