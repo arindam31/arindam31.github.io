@@ -35,6 +35,24 @@ export const categories: { name: CategoryName; icon?: string }[] = [
   { name: "Developer Tools" },
 ];
 
+// Core capabilities shown on the home page. The full tool list (`skills`)
+// lives on the /skills page.
+export type CoreSkill = {
+  title: string;
+  detail: string;
+};
+
+export const coreSkills: CoreSkill[] = [
+  { title: "Python (OOP)", detail: "Python, Click, Logging" },
+  { title: "Test Automation", detail: "Pytest, unittest, Selenium" },
+  { title: "Test Framework Design", detail: "Pytest, Allure, data-driven tests" },
+  { title: "Data Analysis & Visualization", detail: "Pandas, Jupyter Notebook, Plotly" },
+  { title: "Performance Benchmarking", detail: "CPU/GPU benchmarks, InfluxDB, Grafana" },
+  { title: "CI/CD & Git Workflows", detail: "Git, Gerrit, Jenkins, GitHub Actions" },
+  { title: "Linux", detail: "Development, deployment, troubleshooting" },
+  { title: "API & Backend Testing", detail: "RESTful APIs, Django, Postgres" },
+];
+
 export const skills: SkillProps[] = [
   {
     title: "Django",
@@ -91,13 +109,13 @@ export const skills: SkillProps[] = [
     show: true,
   },
   {
-    title: "SQL Alchemy",
+    title: "SQLAlchemy",
     description: "ORM to query database.",
     category: "Database",
     show: true,
   },
   {
-    title: "Restful APIs",
+    title: "RESTful APIs",
     description: "API design pattern for web services.",
     category: "Web Services",
     show: true,
