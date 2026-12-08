@@ -14,7 +14,7 @@ export default function WorkExperiencePage() {
             My professional journey since 2010 — 15+ years and counting.
           </p>
         </div>
-        <WorkHistorySection />
+        <WorkHistorySection showExpandAll />
       </main>
     </div>
   );
